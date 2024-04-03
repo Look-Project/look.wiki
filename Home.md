@@ -6,6 +6,6 @@ Welcome to the look wiki!
 
 회의록
 
-[1차_0325](https://github.com/Look-Project/look/wiki/0325_LooK-1%EC%B0%A8%EB%AF%B8%ED%8C%85) : 주제선정 
+[1차_0325](https://github.com/Look-Project/look/wiki/0325_LooK-1%EC%B0%A8%EB%AF%B8%ED%8C%85) => 주제선정 
 
 ***
