@@ -13,4 +13,10 @@ Welcome to the <look> wiki!
 
 [3차 미팅 : ERD 개별작성 확인, 벤치마킹 발표자 선정, 폴더구조 초안](https://github.com/Look-Project/look/wiki/0401_LooK-3%EC%B0%A8-%EB%AF%B8%ED%8C%85)
 
-[4차 미팅 : DB 논리/물리/자료형/크기 설정완료 & DB서버 구조 선정](https://github.com/Look-Project/look/wiki/0402_LooK-4%EC%B0%A8%EB%AF%B8%ED%8C%85)
+[4차 미팅 : DB 논리/물리/자료형/크기 설정완료 & DB서버 구조 선정](https://github.com/Look-Project/look/wiki/0402_LooK-4%EC%B0%A8%EB%AF%B8%ED%8C%85)  
+
+
+***
+### DB 설정 정보
+
+[유저 및 테이블 생성 쿼리](https://github.com/Look-Project/look/wiki/%EC%9C%A0%EC%A0%80-%EB%B0%8F-%ED%85%8C%EC%9D%B4%EB%B8%94-%EC%83%9D%EC%84%B1-%EC%BF%BC%EB%A6%AC)  
