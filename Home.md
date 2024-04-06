@@ -15,6 +15,8 @@ Welcome to the <look> wiki!
 
 [4차 미팅 : DB 논리/물리/자료형/크기 설정완료 & DB서버 구조 선정](https://github.com/Look-Project/look/wiki/0402_LooK-4%EC%B0%A8%EB%AF%B8%ED%8C%85)  
 
+[5차 미팅 : 이슈 정리 + 2차 강사님미팅](https://github.com/Look-Project/look/wiki/0405_LooK-5%EC%B0%A8-%EB%AF%B8%ED%8C%85)
+
 
 ***
 ### DB 설정 정보
