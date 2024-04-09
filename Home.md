@@ -17,6 +17,8 @@ Welcome to the <look> wiki!
 
 [5차 미팅 : 이슈 정리 + 2차 강사님미팅](https://github.com/Look-Project/look/wiki/0405_LooK-5%EC%B0%A8-%EB%AF%B8%ED%8C%85)
 
+[6차 미팅 : 기획정리, GIT, MVC, 개발일정픽스](https://github.com/Look-Project/look/wiki/0409_LooK-6%EC%B0%A8-%EB%AF%B8%ED%8C%85)
+
 
 ***
 ### DB 설정 정보
