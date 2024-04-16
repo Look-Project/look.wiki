@@ -2,7 +2,19 @@ Welcome to the <look> wiki!
 
 이것저것 기록하는 곳 입니다.
 
+*** 
+## 참고하면 좋은 자료들
 
+#### Git Rebase : 
+
+https://git-scm.com/book/ko/v2/Git-%EB%B8%8C%EB%9E%9C%EC%B9%98-Rebase-%ED%95%98%EA%B8%B0
+
+#### MVC Model : 
+https://codevang.tistory.com/192
+
+https://blog.naver.com/yl9517/222466059670
+
+https://youtu.be/D6EIkCNEPSQ?si=Kq34creo8JRlIf7b
 
 ***
 ### 회의록
