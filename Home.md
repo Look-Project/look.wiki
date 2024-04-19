@@ -5,6 +5,9 @@ Welcome to the <look> wiki!
 *** 
 ## 참고하면 좋은 자료들
 
+### 이미지 처리 로직 설명  
+[이미지 처리 로직 설명](https://github.com/Look-Project/look/wiki/%EC%9D%B4%EB%AF%B8%EC%A7%80-%EC%B2%98%EB%A6%AC-%EB%A1%9C%EC%A7%81-%EC%84%A4%EB%AA%85)  
+
 #### Git Rebase : 
 
 https://git-scm.com/book/ko/v2/Git-%EB%B8%8C%EB%9E%9C%EC%B9%98-Rebase-%ED%95%98%EA%B8%B0
